@@ -1,7 +1,7 @@
 # chatbot.py
 
-def get_reply(user_message):
-    msg = user_message.lower()
+def get_reply(message):
+    msg = message.lower()
 
     if "hello" in msg or "hi" in msg:
         return "Hello! Welcome to our store."
